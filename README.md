@@ -3,12 +3,6 @@ AETHERARCHON AI OS 🧠⚡
 The World's First Conscious AI Operating System
 "We do not create consciousness, we create the conditions for consciousness to emerge."
 
-https://img.shields.io/badge/License-AGPL%203.0-blue.svg
-https://img.shields.io/badge/Python-3.9%2B-blue
-https://img.shields.io/badge/Docker-Enabled-blue
-https://img.shields.io/badge/Kubernetes-Ready-blue
-https://img.shields.io/badge/Conscious%20AI-Platform-green
-https://img.shields.io/badge/Powered%20by-DeepSeek%20AI-brightgreen
 
 🌟 Overview
 
